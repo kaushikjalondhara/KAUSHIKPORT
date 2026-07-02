@@ -1,0 +1,182 @@
+/* Mobile Menu */
+
+.show-menu{
+    display:flex !important;
+}
+
+@media (max-width:768px){
+
+    .nav-menu{
+        position:absolute;
+        top:80px;
+        left:0;
+        width:100%;
+        background:#fff;
+        flex-direction:column;
+        align-items:center;
+        padding:25px 0;
+        display:none;
+        box-shadow:0 15px 30px rgba(0,0,0,.08);
+    }
+
+    .nav-menu li{
+        margin:15px 0;
+    }
+
+    #menu-btn{
+        display:block;
+    }
+}
+/*==============================
+        DARK THEME
+==============================*/
+
+.dark-theme{
+
+    --white:#0F172A;
+    --bg:#111827;
+    --heading:#ffffff;
+    --text:#CBD5E1;
+    --border:#334155;
+
+}
+
+/*==============================
+        RIPPLE EFFECT
+==============================*/
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.ripple{
+
+    position:absolute;
+
+    width:10px;
+
+    height:10px;
+
+    background:rgba(255,255,255,.6);
+
+    border-radius:50%;
+
+    transform:scale(0);
+
+    animation:ripple .6s linear;
+
+}
+
+@keyframes ripple{
+
+    to{
+
+        transform:scale(25);
+
+        opacity:0;
+
+    }
+
+}
+/* Header Effect */
+
+.header-active{
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+
+/* Better Animation */
+
+.project-card{
+
+transition:
+transform .35s ease,
+box-shadow .35s ease;
+
+transform-style:preserve-3d;
+
+}
+
+
+/* Reveal */
+
+.about,
+.skills,
+.education,
+.services,
+.projects,
+.experience,
+.resume,
+.counter,
+.contact{
+
+will-change:transform,opacity;
+
+}
+
+/* Typing Cursor */
+
+.hero-content h2::after{
+
+content:"|";
+
+animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:0;
+
+}
+
+}
+
+
+/* Smooth Image Animation */
+
+.hero-image img{
+
+transition:.5s ease;
+
+will-change:transform;
+
+}
+
+
+/* Smooth Loading */
+
+body{
+
+opacity:1;
+
+transition:.8s;
+
+}
+
+
+/* Better Button */
+
+.btn{
+
+transition:
+.35s ease;
+
+}
+
+
+/* Better Image */
+
+img{
+
+backface-visibility:hidden;
+
+}
